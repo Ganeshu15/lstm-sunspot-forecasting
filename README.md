@@ -2,7 +2,7 @@
 
 Forecasting next month's sunspot number from the previous 11 years (one full solar cycle), comparing a SimpleRNN and an LSTM built in TensorFlow/Keras.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/<your-repo>/blob/main/LSTM_Sunspot_Forecasting.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ganeshu15/lstm-sunspot-forecasting/blob/main/LSTM_Sunspot_Forecasting.ipynb)
 
 ---
 
